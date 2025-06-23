@@ -67,6 +67,7 @@ At 20th level, you can assume the form of an avatar of Gruaghlothor. Using your 
 - You emanate an aura of soporific energy in a 30-foot radius. When a hostile creature starts its turn in the aura, it must make a Constitution saving throw. On a failed save, the creature falls asleep until the start of its next turn or until it takes damage.
 - You have resistance to all damage types.
 - When you hit with a weapon attack, you can choose to deal the attack's damage or attempt to transmute the target's flesh. If you choose transmutation, the target must make a Constitution saving throw (DC equal to your spell save DC). On a failed save, the target is paralyzed until the end of its next turn as its flesh briefly hardens to iron.
-- You can cast heat metal at will, without expending a spell slot.
+- You are under the effect of the Enlarge spell. This cannot be dispelled.
+ - The target's size doubles in all dimensions, and its weight is multiplied by eight. This growth increases its size by one category - from Medium to Large, for example. If there isn't enough room for the target to double its size, the creature or object attains the maximum possible size in the space available. Until the spell ends, the target also has advantage on Strength checks and Strength saving throws. The target's weapons also grow to match its new size. While these weapons are enlarged, the target's attack with them deal 1d4 extra damage.
 
 Once you use this feature, you can't use it again until you finish a long rest.
